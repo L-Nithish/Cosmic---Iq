@@ -1,0 +1,19 @@
+# Dependency directories
+frontend/node_modules/
+node_modules/
+
+# Build outputs
+backend/target/
+frontend/dist/
+dist/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.metadata/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
